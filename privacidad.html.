@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad</title>
+<style>
+  body{font-family:Georgia,serif;max-width:680px;margin:40px auto;padding:0 16px;line-height:1.6;color:#1f3b3d;background:#f4ecd8}
+  h1,h2{font-weight:normal} a{color:#c4663f}
+</style>
+</head>
+<body>
+<h1>Política de privacidad de yt-automation</h1>
+<p>Última actualización: 1 de diciembre de 2026.</p>
+<p><strong>yt-automation</strong> es una herramienta de uso privado que gestiona los canales de YouTube
+«Psicología con datos» y «Psychology with data». No ofrece ningún servicio a terceros.</p>
+<h2>Qué datos usa</h2>
+<ul>
+  <li>Con tu autorización de Google, la herramienta sube vídeos a <strong>nuestros propios canales</strong>
+  de YouTube (permiso <code>youtube.upload</code>) y lee los datos de esos canales y sus vídeos, como
+  vistas, «me gusta» y comentarios (permiso <code>youtube.readonly</code>).</li>
+  <li>No accede a datos de otras personas ni de otros canales.</li>
+</ul>
+<h2>Dónde se guardan</h2>
+<p>Las credenciales de acceso y las estadísticas se guardan únicamente en nuestro servidor privado. No se
+venden, no se comparten con terceros y no se usan para publicidad.</p>
+<h2>Cómo retirar el acceso</h2>
+<p>Puedes revocar el acceso en cualquier momento desde
+<a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Al hacerlo, la
+herramienta deja de poder subir vídeos o leer datos.</p>
+<p>El uso de los datos de las API de Google cumple la
+<a href="https://developers.google.com/terms/api-services-user-data-policy">Política de datos de usuario
+de los servicios de API de Google</a>, incluidos los requisitos de uso limitado.</p>
+<h2>Contacto</h2>
+<p>iacreeations@gmail.com</p>
+
+<hr>
+<h1 id="en">Privacy policy (English)</h1>
+<p><strong>yt-automation</strong> is a private tool that manages our own YouTube channels "Psicología con
+datos" and "Psychology with data". It uploads videos to our own channels (<code>youtube.upload</code>) and
+reads their statistics (<code>youtube.readonly</code>). Credentials and statistics are stored only on our
+private server, are never sold or shared, and are not used for advertising. You can revoke access at
+<a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Use of data from
+Google APIs complies with the Google API Services User Data Policy, including the Limited Use requirements.
+Contact: iacreeations@gmail.com</p>
+</body>
+</html>
